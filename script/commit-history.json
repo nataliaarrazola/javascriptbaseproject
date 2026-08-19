@@ -1,0 +1,21 @@
+[
+  {
+    "sha": "HEAD",
+    "author": "Natalia",
+    "commit": {
+      "date": "2026-08-19T22:08:40.000Z",
+      "message": "Funcionalidad de multiplicación completada",
+      "url": "https://github.com/nataliaarrazola/javascriptbaseproject/commit/HEAD"
+    },
+    "stats": {
+      "total": 37,
+      "additions": 29,
+      "deletions": 8,
+      "date": "2026-08-19"
+    },
+    "coverage": 100,
+    "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  }
+]
